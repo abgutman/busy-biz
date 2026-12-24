@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:29:32.460356+00:00",
+ "generated_at": "2026-12-24T23:45:22.407984+00:00",
  "quotes": [
   {
    "ticker": "ABUS",
@@ -228,7 +228,7 @@
    "change_pct": -2.86,
    "prev_close": 1.4,
    "currency": "USD",
-   "market_time": 1798133284,
+   "market_time": 1798059600,
    "name": "Chilean Cobalt Corp."
   },
   {
@@ -428,7 +428,7 @@
    "change_pct": 0.0,
    "prev_close": 0.0,
    "currency": "USD",
-   "market_time": 1798129900,
+   "market_time": 1798059600,
    "name": "Good Gaming, Inc."
   },
   {
@@ -508,7 +508,7 @@
    "change_pct": 0.0,
    "prev_close": 0.01,
    "currency": "USD",
-   "market_time": 1798131244,
+   "market_time": 1798059600,
    "name": "Investview, Inc."
   },
   {
