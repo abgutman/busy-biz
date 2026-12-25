@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T23:45:22.407984+00:00",
+ "generated_at": "2026-12-25T19:16:48.888717+00:00",
  "quotes": [
   {
    "ticker": "ABUS",
@@ -228,7 +228,7 @@
    "change_pct": -2.86,
    "prev_close": 1.4,
    "currency": "USD",
-   "market_time": 1798059600,
+   "market_time": 1798146000,
    "name": "Chilean Cobalt Corp."
   },
   {
@@ -268,7 +268,7 @@
    "change_pct": 0.0,
    "prev_close": 0.0,
    "currency": "USD",
-   "market_time": 1798059600,
+   "market_time": 1798146000,
    "name": "Ocean Thermal Energy Corp"
   },
   {
@@ -308,7 +308,7 @@
    "change_pct": 62.5,
    "prev_close": 0.02,
    "currency": "USD",
-   "market_time": 1798059600,
+   "market_time": 1798146000,
    "name": "Driveitaway Holdings, Inc."
   },
   {
@@ -338,17 +338,17 @@
    "change_pct": 0.0,
    "prev_close": 2.5,
    "currency": "USD",
-   "market_time": 1798059600,
+   "market_time": 1798146000,
    "name": "Esg Inc."
   },
   {
    "ticker": "ESMC",
-   "price": 0.21,
-   "change": -0.01,
-   "change_pct": -4.55,
+   "price": 0.22,
+   "change": 0.0,
+   "change_pct": 0.0,
    "prev_close": 0.22,
    "currency": "USD",
-   "market_time": 1798059600,
+   "market_time": 1798146000,
    "name": "Escalon Medical Corp"
   },
   {
@@ -428,7 +428,7 @@
    "change_pct": 0.0,
    "prev_close": 0.0,
    "currency": "USD",
-   "market_time": 1798059600,
+   "market_time": 1798146000,
    "name": "Good Gaming, Inc."
   },
   {
@@ -508,7 +508,7 @@
    "change_pct": 0.0,
    "prev_close": 0.01,
    "currency": "USD",
-   "market_time": 1798059600,
+   "market_time": 1798146000,
    "name": "Investview, Inc."
   },
   {
@@ -603,12 +603,12 @@
   },
   {
    "ticker": "NNUP",
-   "price": 2.03,
-   "change": 0.12,
-   "change_pct": 6.3,
+   "price": 2.11,
+   "change": 0.2,
+   "change_pct": 10.5,
    "prev_close": 1.91,
    "currency": "USD",
-   "market_time": 1798059600,
+   "market_time": 1798146000,
    "name": "Nocopi Technologies Inc/Md/"
   },
   {
@@ -713,12 +713,12 @@
   },
   {
    "ticker": "QNTO",
-   "price": 14.9,
-   "change": -0.8,
-   "change_pct": -5.1,
+   "price": 14.95,
+   "change": -0.75,
+   "change_pct": -4.78,
    "prev_close": 15.7,
    "currency": "USD",
-   "market_time": 1798126911,
+   "market_time": 1798146000,
    "name": "Quaint Oak Bancorp, Inc."
   },
   {
@@ -753,12 +753,12 @@
   },
   {
    "ticker": "RPMT",
-   "price": 0.38,
-   "change": -0.03,
-   "change_pct": -7.33,
+   "price": 0.39,
+   "change": -0.02,
+   "change_pct": -4.89,
    "prev_close": 0.41,
    "currency": "USD",
-   "market_time": 1798059600,
+   "market_time": 1798146000,
    "name": "Rego Payment Architectures, Inc."
   },
   {
@@ -773,12 +773,12 @@
   },
   {
    "ticker": "SFES",
-   "price": 0.4,
-   "change": 0.02,
-   "change_pct": 5.26,
+   "price": 0.39,
+   "change": 0.01,
+   "change_pct": 2.63,
    "prev_close": 0.38,
    "currency": "USD",
-   "market_time": 1798059600,
+   "market_time": 1798146000,
    "name": "Safeguard Scientifics Inc"
   },
   {
@@ -798,7 +798,7 @@
    "change_pct": -0.0,
    "prev_close": 0.01,
    "currency": "USD",
-   "market_time": 1798059600,
+   "market_time": 1798146000,
    "name": "Strata Skin Sciences, Inc."
   },
   {
@@ -998,7 +998,7 @@
    "change_pct": 0.0,
    "prev_close": 0.0,
    "currency": "USD",
-   "market_time": 1798059600,
+   "market_time": 1798146000,
    "name": "Windtree Therapeutics Inc /De/"
   },
   {
@@ -1008,7 +1008,7 @@
    "change_pct": 0.0,
    "prev_close": 0.6,
    "currency": "USD",
-   "market_time": 1798059600,
+   "market_time": 1798146000,
    "name": "Welsis Corp."
   },
   {
